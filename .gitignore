@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.venv/
+venv/
+scratch/
+out/
+output/
+*.egg-info/
+task.json
+ci-work/
+ci-logs/
